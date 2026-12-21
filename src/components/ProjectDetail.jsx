@@ -44,7 +44,7 @@ export default function ProjectDetail({ projectId, onBack, onSelectProject }) {
                 {isLive ? "play.google.com" : "preview"}
               </span>
             </div>
-            <ProjectImage src={project.image} alt={project.title} />
+            <ProjectImage src={project.image} style={project.imageStyle} alt={project.title} />
           </div>
 
           <div>

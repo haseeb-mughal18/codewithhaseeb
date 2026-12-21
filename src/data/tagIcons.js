@@ -10,8 +10,14 @@ import {
   SiGooglegemini,
   SiExpo,
   SiOpenjdk,
+  SiFlutter,
+  SiDart,
+  SiGooglemaps,
+  SiNextdotjs,
+  SiDotnet,
+  SiElectron,
 } from "react-icons/si";
-import { MdApi, MdBusiness, MdPalette } from "react-icons/md";
+import { MdApi, MdBusiness, MdPalette, MdStorage } from "react-icons/md";
 
 /**
  * Presentational-only lookup for the free-text tag strings used in
@@ -31,6 +37,14 @@ const tagIcons = {
   "Jetpack Compose": { Icon: SiJetpackcompose, cls: "c3" },
   "Native Android": { Icon: SiAndroid, cls: "c6" },
   "Gemini AI": { Icon: SiGooglegemini, cls: "c3" },
+  "Flutter": { Icon: SiFlutter, cls: "c1" },
+  "Dart": { Icon: SiDart, cls: "c2" },
+  "Google Maps": { Icon: SiGooglemaps, cls: "c6" },
+  "React.js": { Icon: SiReact, cls: "c1" },
+  "Next.js": { Icon: SiNextdotjs, cls: "c7" },
+  "Electron": { Icon: SiElectron, cls: "c1" },
+  ".NET": { Icon: SiDotnet, cls: "c3" },
+  "SQL Server": { Icon: MdStorage, cls: "c2" },
   "Expo": { Icon: SiExpo, cls: "c7" },
   "Java": { Icon: SiOpenjdk, cls: "c8" },
   "Enterprise": { Icon: MdBusiness, cls: "c7" },

@@ -93,7 +93,7 @@ export default function Portfolio({ onSelectProject, onViewAll }) {
               aria-label={`View ${project.title}`}
             >
               <div className="ph">
-                <ProjectImage src={project.image} loading="lazy" />
+                <ProjectImage src={project.image} style={project.imageStyle} loading="lazy" />
                 <div className="overlay">
                   <IconSearch />
                 </div>

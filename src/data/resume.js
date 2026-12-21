@@ -1,5 +1,11 @@
 export const experience = [
   {
+    date: "11/2026 — Present",
+    role: "Software Developer",
+    org: "Y Generation Systems · Karachi",
+    desc: "Building a restaurant POS, inventory, and accounts platform with React, Electron, and .NET APIs on SQL Server. Working on order booking, payments, and call-center screens, inventory and finance reports, and QR-based customer feedback. Also developing its companion Flutter apps: a merchant dashboard, a rider app with Google Maps routing, a waiter order-taking app, and a customer ordering app with vouchers and loyalty points.",
+  },
+  {
     date: "01/2024 — 05/2026",
     role: "React Native Developer",
     org: "Tech Adviser Pvt Ltd · Karachi",
@@ -42,6 +48,7 @@ export const education = [
 
 export const skills = [
   { name: "React Native", pct: 65 },
+  { name: "Flutter", pct: 70 },
   { name: "TypeScript", pct: 60 },
   { name: "Kotlin", pct: 65 },
   { name: "Jetpack Compose", pct: 70 },

@@ -1,5 +1,6 @@
 import {
   SiReact,
+  SiFlutter,
   SiTypescript,
   SiJavascript,
   SiKotlin,
@@ -21,6 +22,7 @@ import { MdApi, MdAutorenew, MdBolt } from "react-icons/md";
  */
 export const skillBadges = {
   "React Native": { Icon: SiReact, cls: "c1" },
+  "Flutter": { Icon: SiFlutter, cls: "c1" },
   "JavaScript": { Icon: SiJavascript, cls: "c2" },
   "TypeScript": { Icon: SiTypescript, cls: "c2" },
   "Kotlin": { Icon: SiKotlin, cls: "c3" },

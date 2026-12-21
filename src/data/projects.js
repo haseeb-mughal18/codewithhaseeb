@@ -1,6 +1,146 @@
-export const categories = ["All", "Mobile Apps", "Android Native", "UI Design"];
+import pakThekedaarImg from "../assets/pakthekedaarImg.png";
+import reveloVoxImg from "../assets/ReveloVoxImg.png";
+import seeImg from "../assets/see.png";
+import ygenLogo from "../assets/Ygen_logo.jpeg";
+
+// Show the whole logo instead of cropping it to fill the frame.
+const logoStyle = { objectFit: "contain", background: "#fff" };
+
+export const categories = ["All", "Mobile Apps", "Web Apps", "Android Native", "UI Design"];
 
 export const projects = [
+  {
+    id: "Pakthekedaar",
+    title: "PakThekedaar",
+    company: "Tech Adviser Pvt Ltd",
+    category: "Mobile Apps",
+    summary:
+      "Pakistan's digital marketplace for building materials and industrial supplies.",
+    description:
+      "PakThekedaar is a smart procurement platform that simplifies how contractors, builders, homeowners, and industrial buyers source construction materials and tools. Browse and request quotations for steel, cement, tiles, plumbing, electrical items, paints, chemicals, hardware, safety gear, and industrial tools — all in one app. Built with React Native and Redux, backed by a REST API layer for catalog, quotation, and order management.",
+    tags: ["React Native", "JavaScript", "Redux", "REST API"],
+    image: pakThekedaarImg,
+    github: "",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.pakthekedaar",
+  },
+  {
+    id: "ReveloVox",
+    title: "ReveloVox — Stress Checker",
+    company: "Tech Adviser Pvt Ltd",
+    category: "Mobile Apps",
+    summary:
+      "Discover your emotional balance with ReveloVox, your personal AI-powered stress level detector.",
+    description:
+      "ReveloVox is an innovative app that uses AI to help you understand and manage your stress levels. By analyzing your voice patterns and other biometric data, it provides insights into your emotional state and offers personalized recommendations for stress reduction. Built in TypeScript on React Native, with Gemini AI driving the analysis layer and Firebase handling auth and result history.",
+    tags: ["React Native", "TypeScript", "Firebase", "Gemini AI"],
+    image: reveloVoxImg,
+    github: "",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.stresschecker",
+  },
+  {
+    id: "See",
+    title: "See — Adapt Your Screen",
+    company: "Native Android",
+    category: "Android Native",
+    summary:
+      "An accessibility app that uses AI to optimize screen settings for better readability and less eye strain.",
+    description:
+      "Struggling to read small text, adjust to bright screens, or see content clearly? See is an accessibility tool designed to make your device screen easier to read and more comfortable to use. Whether you're shopping on Amazon, watching a series on Netflix, or scrolling social media, See helps your device adapt to you. Built natively in Kotlin with Jetpack Compose and Firebase.",
+    tags: ["Native Android", "Kotlin", "Firebase", "Jetpack Compose"],
+    image: seeImg,
+    github: "",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.techadwiser.see",
+  },
+  {
+    id: "EatX By Y Generation Systems",
+    title: "EatX By Y Generation Systems",
+    company: "Y Generation Systems",
+    category: "Web Apps",
+    summary:
+      "A web platform for running restaurants: point of sale, inventory, accounts, and reporting.",
+    description:
+      "A React web app that restaurants use for order booking, payments, inventory, and accounts, also packaged with Electron for POS terminals. It runs on .NET APIs and SQL Server. I redesigned the order booking, payment, order recall, and call-center screens, built inventory and finance reports, worked on the inventory dashboard and its APIs, and added QR-based customer feedback on receipts.",
+    tags: ["React.js", "Electron", ".NET", "SQL Server"],
+    image: ygenLogo,
+    imageStyle: logoStyle,
+    github: "",
+    playStoreUrl: "",
+  },
+  {
+    id: "Merchant-App",
+    title: "Merchant App",
+    company: "Y Generation Systems",
+    category: "Mobile Apps",
+    summary:
+      "A restaurant owner's app for tracking sales, orders, and branch performance from a phone.",
+    description:
+      "A Flutter app that gives restaurant owners a live view of their business, connected to the company's POS platform. The dashboard shows sales KPIs, charts, top products, and top customers, with date and branch filters. Merchants can also accept or decline orders and manage their menu. I redesigned the dashboard and order screens, added skeleton loading, and fixed reporting and order-status issues.",
+    tags: ["Flutter", "Dart", "GetX", "REST API"],
+    image: ygenLogo,
+    imageStyle: logoStyle,
+    github: "",
+    playStoreUrl: "",
+  },
+  {
+    id: "Rider-App",
+    title: "Rider App",
+    company: "Y Generation Systems",
+    category: "Mobile Apps",
+    summary:
+      "A delivery app that takes riders from order assignment to pickup and drop-off.",
+    description:
+      "A Flutter app for restaurant delivery riders. Riders receive assigned orders, accept them, follow a pickup flow, and see the route from the restaurant to the customer on Google Maps. It also includes order history and a performance screen with charts. I worked on the redesigned interface, the pickup flow and slide-to-confirm action, the maps integration, and order notifications.",
+    tags: ["Flutter", "Dart", "Bloc", "Google Maps"],
+    image: ygenLogo,
+    imageStyle: logoStyle,
+    github: "",
+    playStoreUrl: "",
+  },
+  {
+    id: "Waiter-Order-Taking-App",
+    title: "Waiter Order Taking App",
+    company: "Y Generation Systems",
+    category: "Mobile Apps",
+    summary:
+      "A tableside ordering app that lets waiters send orders straight to the kitchen.",
+    description:
+      "A Flutter app for dine-in service, connected to the restaurant POS. Waiters pick a table, build an order with add-ons, send it to the kitchen, and review order history and details. I fixed problems with sending orders to the kitchen and improved the order cards, add-on display, order numbering, and order history.",
+    tags: ["Flutter", "Dart", "GetX", "REST API"],
+    image: ygenLogo,
+    imageStyle: logoStyle,
+    github: "",
+    playStoreUrl: "",
+  },
+  {
+    id: "Consumer-App",
+    title: "Consumer App",
+    company: "Y Generation Systems",
+    category: "Mobile Apps",
+    summary:
+      "A food ordering app for restaurant customers, with vouchers and loyalty points.",
+    description:
+      "A Flutter app that lets customers choose a branch, browse the menu, customize items, and place orders. It includes a cart with vouchers and loyalty points, delivery addresses, checkout, order history, rewards, and feedback. I redesigned the app's screens from onboarding to checkout and fixed layout, loading, and performance issues.",
+    tags: ["Flutter", "Dart", "GetX", "REST API"],
+    image: ygenLogo,
+    imageStyle: logoStyle,
+    github: "",
+    playStoreUrl: "",
+  },
+  {
+    id: "Web-Ordering",
+    title: "Restaurant Web Ordering",
+    company: "Y Generation Systems",
+    category: "Web Apps",
+    summary:
+      "An online ordering website that serves multiple restaurant brands from one codebase.",
+    description:
+      "A Next.js website where customers order online, with each restaurant's branding and menu loaded from its domain. I contributed a dynamic privacy policy page that adapts to the restaurant being viewed, linked it from the footer, and fixed configuration errors in the local setup.",
+    tags: ["Next.js", "TypeScript", "Redux", "REST API"],
+    image: ygenLogo,
+    imageStyle: logoStyle,
+    github: "",
+    playStoreUrl: "",
+  },
   {
     id: "Doctor-Appointment-App",
     title: "Appoint Me",
@@ -15,36 +155,6 @@ export const projects = [
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHUVuR4n-IHW2oIIIF1XWuLViFGM982n5WQ-ZcfMIs3tQlt20iGvPFKSA&s=10",
     github: "",
     playStoreUrl: "",
-  },
-  {
-    id: "Pakthekedaar",
-    title: "PakThekedaar",
-    company: "Tech Adviser Pvt Ltd",
-    category: "Mobile Apps",
-    summary:
-      "Pakistan's digital marketplace for building materials and industrial supplies.",
-    description:
-      "PakThekedaar is a smart procurement platform that simplifies how contractors, builders, homeowners, and industrial buyers source construction materials and tools. Browse and request quotations for steel, cement, tiles, plumbing, electrical items, paints, chemicals, hardware, safety gear, and industrial tools — all in one app. Built with React Native and Redux, backed by a REST API layer for catalog, quotation, and order management.",
-    tags: ["React Native", "JavaScript", "Redux", "REST API"],
-    image:
-      "https://play-lh.googleusercontent.com/UpZofF1S1PRucEmdshDCCk2ORrPzkqL1Imly_cYxQ_PnmmIG0eQf8D2GzmcVmTclighvX3-NBmP8VzOsy7jpoA=w480-h960-rw",
-    github: "",
-    playStoreUrl: "https://play.google.com/store/apps/details?id=com.pakthekedaar",
-  },
-  {
-    id: "ReveloVox",
-    title: "ReveloVox — Stress Checker",
-    company: "Tech Adviser Pvt Ltd",
-    category: "Mobile Apps",
-    summary:
-      "Discover your emotional balance with ReveloVox, your personal AI-powered stress level detector.",
-    description:
-      "ReveloVox is an innovative app that uses AI to help you understand and manage your stress levels. By analyzing your voice patterns and other biometric data, it provides insights into your emotional state and offers personalized recommendations for stress reduction. Built in TypeScript on React Native, with Gemini AI driving the analysis layer and Firebase handling auth and result history.",
-    tags: ["React Native", "TypeScript", "Firebase", "Gemini AI"],
-    image:
-      "https://play-lh.googleusercontent.com/tD4-dpSf7d-MZ6w5SGP0iInUgSvuQDs70x94YImYY9ym8-3BpFrybL7EZWxp1UQST8RgP3RDKx4mGQ7Hc6FM=w480-h960-rw",
-    github: "",
-    playStoreUrl: "https://play.google.com/store/apps/details?id=com.stresschecker",
   },
   {
     id: "Time-Management-App",
@@ -75,21 +185,6 @@ export const projects = [
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_-0sf3U2NFU_HbUwVEP5FTxT9K4gMvaNW6MJrrGeThA&s=10",
     github: "",
     playStoreUrl: "",
-  },
-  {
-    id: "See",
-    title: "See — Adapt Your Screen",
-    company: "Native Android",
-    category: "Android Native",
-    summary:
-      "An accessibility app that uses AI to optimize screen settings for better readability and less eye strain.",
-    description:
-      "Struggling to read small text, adjust to bright screens, or see content clearly? See is an accessibility tool designed to make your device screen easier to read and more comfortable to use. Whether you're shopping on Amazon, watching a series on Netflix, or scrolling social media, See helps your device adapt to you. Built natively in Kotlin with Jetpack Compose and Firebase.",
-    tags: ["Native Android", "Kotlin", "Firebase", "Jetpack Compose"],
-    image:
-      "https://play-lh.googleusercontent.com/0KY4xk8bUYkhZFOGBan-49MB8kIJUDk8IgTgpWXV87QFLXpsorOWDJ3n0ZB0GwaYnjvmxZBnaIPTutcfHIFTln4=w480-h960-rw",
-    github: "",
-    playStoreUrl: "https://play.google.com/store/apps/details?id=com.techadwiser.see",
   },
   {
     id: "Cafe-App",

@@ -39,8 +39,8 @@ export default function ProjectsPage({ onSelectProject, onBack }) {
             ALL <span>PROJECTS</span>
           </h2>
           <p className="subpage-lead" style={{ marginTop: 18 }}>
-            A collection of mobile applications I've designed and developed
-            using React Native, Kotlin and modern backend technologies.
+            A collection of mobile and web applications I've designed and developed
+            using React Native, Flutter, Kotlin, React and modern backend technologies.
           </p>
         </div>
 
@@ -77,7 +77,7 @@ export default function ProjectsPage({ onSelectProject, onBack }) {
 
                 <div className="pl-left">
                   <div className="pl-app-icon">
-                    <ProjectImage src={project.image} loading="lazy" />
+                    <ProjectImage src={project.image} style={project.imageStyle} loading="lazy" />
                   </div>
 
                   <div className="pl-info">
