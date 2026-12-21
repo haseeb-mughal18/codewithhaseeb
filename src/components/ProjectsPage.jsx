@@ -1,5 +1,6 @@
 import { useState } from "react";
 import Reveal from "./Reveal";
+import ProjectImage from "./ProjectImage";
 import { IconArrowLeft, IconArrowRight } from "./Icons";
 import { projects, categories } from "../data/projects";
 import { iconFor } from "../data/tagIcons";
@@ -76,7 +77,7 @@ export default function ProjectsPage({ onSelectProject, onBack }) {
 
                 <div className="pl-left">
                   <div className="pl-app-icon">
-                    <img src={project.image} alt="" loading="lazy" />
+                    <ProjectImage src={project.image} loading="lazy" />
                   </div>
 
                   <div className="pl-info">

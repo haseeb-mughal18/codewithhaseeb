@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Reveal from "./Reveal";
 import SectionTitle from "./SectionTitle";
+import ProjectImage from "./ProjectImage";
 import { IconSearch, IconArrowRight, IconPlayStore } from "./Icons";
 import { projects, categories } from "../data/projects";
 import playStoreBadge from "../assets/google-play.png";
@@ -92,7 +93,7 @@ export default function Portfolio({ onSelectProject, onViewAll }) {
               aria-label={`View ${project.title}`}
             >
               <div className="ph">
-                <img src={project.image} alt="" loading="lazy" />
+                <ProjectImage src={project.image} loading="lazy" />
                 <div className="overlay">
                   <IconSearch />
                 </div>

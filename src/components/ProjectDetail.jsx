@@ -1,4 +1,5 @@
 import { IconArrowLeft, IconArrowRight, IconLayers, IconSmartphone } from "./Icons";
+import ProjectImage from "./ProjectImage";
 import { projects } from "../data/projects";
 import { iconFor } from "../data/tagIcons";
 import playStoreBadge from "../assets/google-play.png";
@@ -43,7 +44,7 @@ export default function ProjectDetail({ projectId, onBack, onSelectProject }) {
                 {isLive ? "play.google.com" : "preview"}
               </span>
             </div>
-            <img src={project.image} alt={project.title} />
+            <ProjectImage src={project.image} alt={project.title} />
           </div>
 
           <div>

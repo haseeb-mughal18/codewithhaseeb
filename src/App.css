@@ -419,7 +419,7 @@ body::after {
   height: 100%;
   object-fit: cover;
   object-position: top center;
-  filter: grayscale(100%) contrast(1.05);
+  /* filter: grayscale(100%) contrast(1.05); */
 }
 
 .hero-photo-frame::after {
@@ -431,7 +431,7 @@ body::after {
 
 .code-card {
   position: absolute;
-  bottom: 4%;
+  top: 80%;
   right: -18%;
   width: 210px;
   z-index: 3;
@@ -1224,6 +1224,28 @@ body::after {
   fill: none;
 }
 
+/* Shown by ProjectImage when a project image fails to load. */
+.img-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: var(--grad);
+}
+
+.img-fallback svg {
+  width: 40%;
+  max-width: 64px;
+  height: auto;
+  stroke: #fff;
+}
+
+.pd-preview .img-fallback {
+  aspect-ratio: 4 / 3;
+  height: auto;
+}
+
 .gallery-caption {
   padding: 16px 18px 18px;
   border-top: 1px solid var(--border);
@@ -1463,10 +1485,19 @@ body::after {
   align-self: flex-start;
 }
 
+.contact-form button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
 .form-note {
   font-size: 0.78rem;
   color: var(--accent);
   font-weight: 600;
+}
+
+.form-note--error {
+  color: #ff8a8a;
 }
 
 @media (max-width: 800px) {

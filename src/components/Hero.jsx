@@ -1,4 +1,4 @@
-import heroImg from "../assets/MyImage.jpg";
+import heroImg from "../assets/my_image.png";
 import { IconArrowRight } from "./Icons";
 import { badgeFor } from "../data/skillBadges";
 

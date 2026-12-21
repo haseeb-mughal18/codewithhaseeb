@@ -11,31 +11,54 @@ import {
 } from "./Icons";
 import { socials, contactDetails } from "../data/socials";
 
+const EMPTY_FORM = { name: "", email: "", subject: "", message: "" };
+
 export default function Contact() {
-  const [form, setForm] = useState({
-    name: "",
-    email: "",
-    subject: "",
-    message: "",
-  });
-  const [sent, setSent] = useState(false);
+  const [form, setForm] = useState(EMPTY_FORM);
+  const [status, setStatus] = useState("idle"); // idle | sending | sent | error
 
   const update = (field) => (e) => {
     setForm((prev) => ({ ...prev, [field]: e.target.value }));
-    setSent(false);
+    setStatus("idle");
   };
 
-  // No backend wired up — hand the message to the user's mail client.
-  const handleSubmit = (e) => {
+  const subject = form.subject || `Portfolio enquiry from ${form.name}`;
+  const body = `${form.message}\n\n— ${form.name}\n${form.email}`;
+  const mailto = `mailto:${contactDetails.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+  // The site is static, so FormSubmit relays the message to our inbox.
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    const subject = encodeURIComponent(
-      form.subject || `Portfolio enquiry from ${form.name}`
-    );
-    const body = encodeURIComponent(
-      `${form.message}\n\n— ${form.name}\n${form.email}`
-    );
-    window.location.href = `mailto:${contactDetails.email}?subject=${subject}&body=${body}`;
-    setSent(true);
+    setStatus("sending");
+    try {
+      const res = await fetch(
+        `https://formsubmit.co/ajax/${contactDetails.email}`,
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            Accept: "application/json",
+          },
+          body: JSON.stringify({
+            name: form.name,
+            email: form.email,
+            message: form.message,
+            _subject: subject,
+          }),
+          signal: AbortSignal.timeout(20000),
+        }
+      );
+      const data = await res.json();
+      // A 200 can still carry success: "false" (a string), e.g. before activation.
+      if (!res.ok || String(data.success) !== "true") {
+        throw new Error(data.message || `HTTP ${res.status}`);
+      }
+      setForm(EMPTY_FORM);
+      setStatus("sent");
+    } catch (err) {
+      console.error("Contact form failed:", err);
+      setStatus("error");
+    }
   };
 
   return (
@@ -127,6 +150,7 @@ export default function Contact() {
                 placeholder="Your Name"
                 value={form.name}
                 onChange={update("name")}
+                disabled={status === "sending"}
                 required
               />
               <input
@@ -134,6 +158,7 @@ export default function Contact() {
                 placeholder="Your Email"
                 value={form.email}
                 onChange={update("email")}
+                disabled={status === "sending"}
                 required
               />
             </div>
@@ -143,26 +168,39 @@ export default function Contact() {
               placeholder="Subject"
               value={form.subject}
               onChange={update("subject")}
+              disabled={status === "sending"}
             />
 
             <textarea
               placeholder="Your Message"
               value={form.message}
               onChange={update("message")}
+              disabled={status === "sending"}
               required
             />
 
-            <button type="submit" className="btn-yellow">
-              Send Message
+            <button
+              type="submit"
+              className="btn-yellow"
+              disabled={status === "sending"}
+            >
+              {status === "sending" ? "Sending..." : "Send Message"}
               <IconSend />
             </button>
 
-            {sent && (
-              <p className="form-note">
-                Your mail app should be open — hit send there and it's on its
-                way.
-              </p>
-            )}
+            <div role="status">
+              {status === "sent" && (
+                <p className="form-note">
+                  Thanks! Your message has been sent. I'll get back to you soon.
+                </p>
+              )}
+              {status === "error" && (
+                <p className="form-note form-note--error">
+                  Your message couldn't be sent. Please try again, or{" "}
+                  <a href={mailto}>send it from your email app</a>.
+                </p>
+              )}
+            </div>
           </Reveal>
         </div>
       </div>
