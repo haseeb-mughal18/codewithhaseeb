@@ -13,7 +13,7 @@ import {
 export const posts = [
   {
     id: "new-architecture",
-    meta: "Mobile Dev · Dec 2026",
+    meta: "Mobile Dev · Dec 2025",
     title: "Migrating to React Native's New Architecture",
     excerpt:
       "A practical order of work for moving an app to Fabric and Turbo Modules.",
@@ -69,7 +69,7 @@ export const posts = [
   },
   {
     id: "compose-vs-xml",
-    meta: "Kotlin · Dec 2026",
+    meta: "Kotlin · Dec 2025",
     title: "Jetpack Compose vs XML: When to Choose What",
     excerpt: "Comparing performance, maintainability, and developer experience.",
     gradient: "linear-gradient(140deg,#123d2c,#14213d)",
@@ -116,7 +116,7 @@ export const posts = [
   },
   {
     id: "bundle-size",
-    meta: "Performance · Dec 2026",
+    meta: "Performance · Jan 2026",
     title: "A Practical Guide to React Native Bundle Size",
     excerpt: "Measure first, then shrink your JavaScript, native code, and assets.",
     gradient: "linear-gradient(140deg,#4a2a0b,#1a1428)",
@@ -170,7 +170,7 @@ export const posts = [
   },
   {
     id: "learning-kotlin",
-    meta: "Career · Dec 2026",
+    meta: "Career · March 2025",
     title: "Native Kotlin for React Native Developers",
     excerpt:
       "Why understanding the native platform makes you a better RN engineer.",
@@ -218,7 +218,7 @@ export const posts = [
   },
   {
     id: "reanimated",
-    meta: "Animation · Dec 2026",
+    meta: "Animation · Jan 2026",
     title: "Building Smooth Animations with Reanimated",
     excerpt: "A hands-on guide to gesture-driven UI on the UI thread.",
     gradient: "linear-gradient(140deg,#4a1a5c,#1a1640)",
@@ -266,7 +266,7 @@ export const posts = [
   },
   {
     id: "eas-fastlane",
-    meta: "DevOps · Dec 2026",
+    meta: "DevOps · May 2026",
     title: "Automating Releases with EAS Build & Fastlane",
     excerpt: "Two ways to replace manual store uploads with one command.",
     gradient: "linear-gradient(140deg,#0f2f5c,#101428)",
