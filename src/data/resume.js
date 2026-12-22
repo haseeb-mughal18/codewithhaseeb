@@ -85,13 +85,16 @@ export const stats = [
   { num: "8+", lbl: "Happy Clients" },
 ];
 
+// Born November 1996 (getMonth() is 0-based, so 10 = November)
+const today = new Date();
+const age = today.getFullYear() - 1996 - (today.getMonth() < 10 ? 1 : 0);
+
 export const personalInfo = [
-  { label: "First Name", value: "Haseeb" },
-  { label: "Last Name", value: "Mughal" },
-  { label: "Age", value: "29 Years" },
+  { label: "Full Name", value: "Haseeb Mughal" },
+  { label: "Age", value: `${age} Years` },
   { label: "Residence", value: "Karachi, Sindh" },
-  { label: "Phone", value: "0305 2114394" },
+  { label: "Phone", value: "+92 305 2114394" },
   { label: "Nationality", value: "Pakistani" },
-  { label: "Email", value: ["haseebmughalmsb@gmail.com "] },
-  { label: "Languages", value: "Urdu, English, Punjabi" },
+  { label: "Email", value: "haseebmughalmsb@gmail.com", href: "mailto:haseebmughalmsb@gmail.com" },
+  { label: "Languages", value: "Urdu, English" },
 ];

@@ -21,12 +21,12 @@ export default function About() {
               {personalInfo.map((item) => (
                 <div className="info-item" key={item.label}>
                   <b>{item.label}</b>
-                  <span>{item.value}</span>
+                  <span>{item.href ? <a href={item.href}>{item.value}</a> : item.value}</span>
                 </div>
               ))}
-              <div className="info-item">
+              <div className="info-item" style={{ gridColumn: "1 / -1" }}>
                 <b>Website</b>
-                <span>haseeb-mughal18.github.io/codewithhaseeb</span>
+                <span><a href="https://haseeb-mughal18.github.io/codewithhaseeb/" target="_blank" rel="noopener noreferrer">haseeb-mughal18.github.io/codewithhaseeb</a></span>
               </div>
             </div>
 
