@@ -1,7 +1,7 @@
 import pakThekedaarImg from "../assets/pakthekedaarImg.png";
 import reveloVoxImg from "../assets/ReveloVoxImg.png";
 import seeImg from "../assets/see.png";
-import ygenLogo from "../assets/Ygen_logo.jpeg";
+import ygenLogo from "../assets/ygen.png";
 import eatxImg from "../assets/Eatx_Project.png";
 
 // Show the whole logo instead of cropping it to fill the frame.
