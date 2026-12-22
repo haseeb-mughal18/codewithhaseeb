@@ -55,7 +55,7 @@ export default function Portfolio({ onSelectProject, onViewAll }) {
         </Reveal>
 
         <div className="gallery-grid">
-          {visible.map((project, i) => (
+          {visible.slice(0, 6).map((project, i) => (
             <Reveal
               as="button"
               key={project.id}
