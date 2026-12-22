@@ -2,7 +2,7 @@ import { useState } from "react";
 import Reveal from "./Reveal";
 import SectionTitle from "./SectionTitle";
 import ProjectImage from "./ProjectImage";
-import { IconSearch, IconArrowRight, IconPlayStore } from "./Icons";
+import { IconSearch, IconArrowRight, IconPlayStore, IconGlobe } from "./Icons";
 import { projects, categories } from "../data/projects";
 import playStoreBadge from "../assets/google-play.png";
 
@@ -85,6 +85,19 @@ export default function Portfolio({ onSelectProject, onViewAll }) {
                     onClick={(e) => e.stopPropagation()}
                   >
                    <img src={playStoreBadge} alt="Get it on Google Play" />
+                  </a>
+                )}
+
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    className="play-badge"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Visit ${project.title} live site`}
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    <IconGlobe width="14" height="14" aria-hidden="true" />
                   </a>
                 )}
               </div>

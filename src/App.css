@@ -1338,6 +1338,16 @@ body::after {
   display: block;
 }
 
+.play-badge svg {
+  stroke: currentColor;
+  fill: none;
+}
+
+/* project with both links: second badge sits left of the first */
+.gallery-caption .play-badge + .play-badge {
+  right: 52px;
+}
+
 .play-badge:hover {
   transform: translateY(calc(-50% - 2px));
   border-color: var(--accent);
@@ -1870,6 +1880,7 @@ body::after {
 }
 
 .pl-live {
+  text-decoration: none;
   display: inline-flex;
   align-items: center;
   gap: 5px;

@@ -66,6 +66,7 @@ export const projects = [
     imageStyle: { objectFit: "contain", aspectRatio: "auto" },
     github: "",
     playStoreUrl: "",
+    liveUrl: "",
   },
   {
     id: "Merchant-App",
@@ -81,6 +82,7 @@ export const projects = [
     imageStyle: logoStyle,
     github: "",
     playStoreUrl: "",
+    liveUrl: "",
   },
   {
     id: "Rider-App",
@@ -96,6 +98,7 @@ export const projects = [
     imageStyle: logoStyle,
     github: "",
     playStoreUrl: "",
+    liveUrl: "",
   },
   {
     id: "Waiter-Order-Taking-App",
@@ -111,6 +114,7 @@ export const projects = [
     imageStyle: logoStyle,
     github: "",
     playStoreUrl: "",
+    liveUrl: "",
   },
   {
     id: "Consumer-App",
@@ -126,6 +130,7 @@ export const projects = [
     imageStyle: logoStyle,
     github: "",
     playStoreUrl: "",
+    liveUrl: "",
   },
   {
     id: "Web-Ordering",
@@ -141,6 +146,7 @@ export const projects = [
     imageStyle: logoStyle,
     github: "",
     playStoreUrl: "",
+    liveUrl: "",
   },
   {
     id: "Doctor-Appointment-App",
@@ -156,6 +162,7 @@ export const projects = [
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHUVuR4n-IHW2oIIIF1XWuLViFGM982n5WQ-ZcfMIs3tQlt20iGvPFKSA&s=10",
     github: "",
     playStoreUrl: "",
+    liveUrl: "",
   },
   {
     id: "Time-Management-App",
@@ -171,6 +178,7 @@ export const projects = [
       "https://images.unsplash.com/photo-1506784365847-bbad939e9335?w=800&q=80",
     github: "",
     playStoreUrl: "",
+    liveUrl: "",
   },
   {
     id: "Gofit",
@@ -186,6 +194,7 @@ export const projects = [
       "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_-0sf3U2NFU_HbUwVEP5FTxT9K4gMvaNW6MJrrGeThA&s=10",
     github: "",
     playStoreUrl: "",
+    liveUrl: "",
   },
   {
     id: "Cafe-App",
@@ -201,6 +210,7 @@ export const projects = [
       "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80",
     github: "",
     playStoreUrl: "",
+    liveUrl: "",
   },
   {
     id: "Barber-Appointment-App",
@@ -216,6 +226,7 @@ export const projects = [
       "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=800&q=80",
     github: "",
     playStoreUrl: "",
+    liveUrl: "",
   },
   {
     id: "Store-Perfect",
@@ -231,5 +242,6 @@ export const projects = [
       "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?w=800&q=80",
     github: "",
     playStoreUrl: "",
+    liveUrl: "",
   },
 ];

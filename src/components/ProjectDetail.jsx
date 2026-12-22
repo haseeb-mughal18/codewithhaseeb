@@ -20,8 +20,8 @@ export default function ProjectDetail({ projectId, onBack, onSelectProject }) {
 
   if (!project) return null;
 
-  const isPlayStore = project.liveUrl?.includes("play.google.com");
-  const isLive = Boolean(project.playStoreUrl);
+  const isPlayStore = Boolean(project.playStoreUrl);
+  const isLive = Boolean(project.playStoreUrl || project.liveUrl);
 
   const prevProject = projects[(index - 1 + projects.length) % projects.length];
   const nextProject = projects[(index + 1) % projects.length];
@@ -41,7 +41,11 @@ export default function ProjectDetail({ projectId, onBack, onSelectProject }) {
               <span className="pd-dot" />
               <span className="pd-dot" />
               <span className="pd-preview-url">
-                {isLive ? "play.google.com" : "preview"}
+                {project.liveUrl
+                  ? project.liveUrl.replace(/^https?:\/\//, "")
+                  : isPlayStore
+                    ? "play.google.com"
+                    : "preview"}
               </span>
             </div>
             <ProjectImage src={project.image} style={project.imageStyle} alt={project.title} />
@@ -95,7 +99,7 @@ export default function ProjectDetail({ projectId, onBack, onSelectProject }) {
               </div>
             </div>
 
-            {(project.github || project.playStoreUrl) && (
+            {(project.github || isLive) && (
               <div className="pd-actions">
                 {project.github && (
                   <a
@@ -109,7 +113,19 @@ export default function ProjectDetail({ projectId, onBack, onSelectProject }) {
                   </a>
                 )}
 
-                {project.playStoreUrl && !isPlayStore && (
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="btn-yellow"
+                  >
+                    Visit Live Site
+                    <IconArrowRight />
+                  </a>
+                )}
+
+                {isPlayStore && (
                   <a
                     href={project.playStoreUrl}
                     target="_blank"

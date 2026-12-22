@@ -63,7 +63,7 @@ export default function ProjectsPage({ onSelectProject, onBack }) {
 
         <div className="pl-grid">
           {visible.map((project, i) => {
-            const isLive = Boolean(project.playStoreUrl);
+            const isLive = Boolean(project.playStoreUrl || project.liveUrl);
             return (
               <Reveal
                 as="button"
@@ -88,6 +88,17 @@ export default function ProjectsPage({ onSelectProject, onBack }) {
                           <span className="live-dot" />
                           Live
                         </span>
+                      )}
+                      {project.liveUrl && (
+                        <a
+                          href={project.liveUrl}
+                          className="pl-live"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => e.stopPropagation()}
+                        >
+                          Visit Site
+                        </a>
                       )}
                     </div>
 
