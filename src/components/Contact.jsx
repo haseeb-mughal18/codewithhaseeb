@@ -26,31 +26,27 @@ export default function Contact() {
   const body = `${form.message}\n\n— ${form.name}\n${form.email}`;
   const mailto = `mailto:${contactDetails.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
-  // The site is static, so FormSubmit relays the message to our inbox.
+  // The site is static, so Web3Forms relays the message to our inbox.
   const handleSubmit = async (e) => {
     e.preventDefault();
     setStatus("sending");
     try {
-      const res = await fetch(
-        `https://formsubmit.co/ajax/${contactDetails.email}`,
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Accept: "application/json",
-          },
-          body: JSON.stringify({
-            name: form.name,
-            email: form.email,
-            message: form.message,
-            _subject: subject,
-          }),
-          signal: AbortSignal.timeout(20000),
-        }
-      );
+      const res = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        // Form-encoded, not JSON: JSON needs a CORS preflight, which their firewall can reject.
+        body: new URLSearchParams({
+          access_key: contactDetails.web3formsKey,
+          from_name: "Haseeb Mughal Portfolio",
+          subject: `New enquiry from ${form.name}${form.subject && `: ${form.subject}`}`,
+          name: form.name,
+          email: form.email,
+          message: form.message,
+        }),
+        signal: AbortSignal.timeout(20000),
+      });
       const data = await res.json();
-      // A 200 can still carry success: "false" (a string), e.g. before activation.
-      if (!res.ok || String(data.success) !== "true") {
+      if (!res.ok || !data.success) {
         throw new Error(data.message || `HTTP ${res.status}`);
       }
       setForm(EMPTY_FORM);

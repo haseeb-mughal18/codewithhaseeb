@@ -27,6 +27,8 @@ export const socials = [
 export const contactDetails = {
   address: "Karachi, Sindh, Pakistan",
   email: "haseebmughalmsb@gmail.com",
+  // Public by design: it can only send mail to the inbox it was created for.
+  web3formsKey: "435019b9-8399-47bf-b3be-0efe1e5244e2",
   phone: "0305 2114394",
   website: "haseebmughal18.github.io/codewithhaseeb",
   websiteUrl: "https://haseeb-mughal18.github.io/codewithhaseeb/",
