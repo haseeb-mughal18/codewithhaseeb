@@ -3,6 +3,8 @@ import reveloVoxImg from "../assets/ReveloVoxImg.png";
 import seeImg from "../assets/see.png";
 import ygenLogo from "../assets/ygen.png";
 import eatxImg from "../assets/Eatx_Project.png";
+import merchantImg from "../assets/eatxmerchant.webp";
+import riderImg from "../assets/rider.webp";
 
 // Show the whole logo instead of cropping it to fill the frame.
 const logoStyle = { objectFit: "contain", background: "#fff" };
@@ -78,8 +80,8 @@ export const projects = [
     description:
       "A Flutter app that gives restaurant owners a live view of their business, connected to the company's POS platform. The dashboard shows sales KPIs, charts, top products, and top customers, with date and branch filters. Merchants can also accept or decline orders and manage their menu. I redesigned the dashboard and order screens, added skeleton loading, and fixed reporting and order-status issues.",
     tags: ["Flutter", "Dart", "GetX", "REST API"],
-    image: ygenLogo,
-    imageStyle: logoStyle,
+    image: merchantImg,
+        imageStyle: { objectFit: "cover", aspectRatio: "auto" },
     github: "",
     playStoreUrl: "",
     liveUrl: "",
@@ -94,8 +96,8 @@ export const projects = [
     description:
       "A Flutter app for restaurant delivery riders. Riders receive assigned orders, accept them, follow a pickup flow, and see the route from the restaurant to the customer on Google Maps. It also includes order history and a performance screen with charts. I worked on the redesigned interface, the pickup flow and slide-to-confirm action, the maps integration, and order notifications.",
     tags: ["Flutter", "Dart", "Bloc", "Google Maps"],
-    image: ygenLogo,
-    imageStyle: logoStyle,
+    image: riderImg,
+    imageStyle: { objectFit: "cover", aspectRatio: "auto" },
     github: "",
     playStoreUrl: "",
     liveUrl: "",
