@@ -54,33 +54,6 @@ export default function Portfolio({ onSelectProject, onViewAll }) {
           ))}
         </Reveal>
 
-        {/* <div className="gallery-grid">
-          {visible.map((project, i) => (
-            <Reveal
-              as="button"
-              key={project.id}
-              index={i}
-              className="gallery-item"
-              type="button"
-              onClick={() => onSelectProject(project.id)}
-              aria-label={`View ${project.title}`}
-            >
-              <div className="ph">
-                <img src={project.image} alt="" loading="lazy" />
-              </div>
-
-              <div className="gallery-caption">
-                {project.title}
-                <small>{project.company}</small>
-              </div>
-
-              <div className="overlay">
-                <IconSearch />
-              </div>
-            </Reveal>
-          ))}
-        </div> */}
-
         <div className="gallery-grid">
           {visible.map((project, i) => (
             <Reveal

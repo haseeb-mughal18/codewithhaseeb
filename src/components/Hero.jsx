@@ -4,6 +4,8 @@ import { badgeFor } from "../data/skillBadges";
 
 const HERO_TECH = [
   "React Native",
+  "React.js",
+  "Flutter",
   "JavaScript",
   "TypeScript",
   "Kotlin",
@@ -14,7 +16,7 @@ const HERO_TECH = [
   "REST APIs",
   "CI/CD",
   "Reanimated",
-  "React.js",
+  
 ];
 
 export default function Hero({ onViewProjects }) {
@@ -40,7 +42,7 @@ export default function Hero({ onViewProjects }) {
               &nbsp;&nbsp;name: <span className="cl-str">'Haseeb'</span>,
             </div>
             <div>
-              &nbsp;&nbsp;role: <span className="cl-str">'RN Developer'</span>,
+              &nbsp;&nbsp;role: <span className="cl-str">'Software Developer'</span>,
             </div>
             <div>
               &nbsp;&nbsp;based: <span className="cl-str">'Karachi'</span>
@@ -54,18 +56,14 @@ export default function Hero({ onViewProjects }) {
         <div>
           <div className="hero-eyebrow">I'M HASEEB MUGHAL.</div>
 
-          <h1 className="hero-role">
-            React Native &amp;
-            <br />
-            Android Developer
-          </h1>
+          <h1 className="hero-role">Software Developer</h1>
 
           <p className="hero-desc">
-            Mobile application developer building cross-platform apps with React
-            Native CLI, Expo, Redux, and REST APIs. I deliver polished features
-            for booking, productivity, marketplace, and wellness products —
-            including apps published on the Google Play Store — bridging
-            frontend UI, backend integration, and Android tuning.
+            Currently at Y Generation Systems, developing a restaurant POS,
+            inventory, and accounts platform with React, Electron, and .NET
+            APIs, plus Flutter apps for merchants, riders, waiters, and
+            customers. Also experienced in React Native CLI, Expo, and Redux,
+            with apps published on the Google Play Store.
           </p>
 
           <div className="hero-actions">

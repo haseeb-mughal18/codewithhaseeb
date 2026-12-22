@@ -3,19 +3,37 @@ export const experience = [
     date: "11/2026 — Present",
     role: "Software Developer",
     org: "Y Generation Systems · Karachi",
-    desc: "Building a restaurant POS, inventory, and accounts platform with React, Electron, and .NET APIs on SQL Server. Working on order booking, payments, and call-center screens, inventory and finance reports, and QR-based customer feedback. Also developing its companion Flutter apps: a merchant dashboard, a rider app with Google Maps routing, a waiter order-taking app, and a customer ordering app with vouchers and loyalty points.",
+    desc: "Develop a restaurant POS, inventory, and accounts platform using React, Electron, and .NET APIs on SQL Server. Redesigned order booking, payment, order recall, and call-center screens; built inventory and finance reports; added QR-based customer feedback.",
+    projects: [
+      { title: "Merchant App (Flutter)", desc: "Sales dashboard, order acceptance, and menu management for restaurant owners." },
+      { title: "Rider App (Flutter)", desc: "Delivery app with a pickup flow, Google Maps routing, and order notifications." },
+      { title: "Waiter Order Taking App (Flutter)", desc: "Tableside ordering with add-ons, sent straight to the kitchen." },
+      { title: "Consumer App (Flutter)", desc: "Food ordering app with vouchers, loyalty points, and checkout." },
+      { title: "Restaurant Web Ordering (Next.js)", desc: "Contributed a privacy policy page that adapts to each restaurant's domain." },
+    ],
   },
   {
     date: "01/2024 — 05/2026",
     role: "React Native Developer",
     org: "Tech Adviser Pvt Ltd · Karachi",
-    desc: "Designing, developing, and deploying cross-platform mobile apps with Expo and React Native CLI across the full development lifecycle. Key projects: Doctor Appointment App, Time Management App, PakThekedaar, and ReveloVox — Stress Checker. Integrated REST APIs, managed state with Redux, and tested/debugged across Android and iOS.",
+    desc: "Design, develop, and deploy cross-platform mobile applications using Expo and React Native CLI across the full development lifecycle. Integrated REST APIs, managed state with Redux, and tested, debugged, and optimized performance across Android and iOS.",
+    projects: [
+      { title: "Doctor Appointment App (Expo)", desc: "Booking platform for patients to find doctors, schedule visits, manage profiles, and receive notifications." },
+      { title: "Time Management App (CLI)", desc: "Productivity app with task planning, reminders, activity analytics, and custom themes." },
+      { title: "PakThekedaar (CLI)", desc: "Construction and contractor marketplace, published on the Google Play Store." },
+      { title: "ReveloVox - Stress Checker", desc: "Health and wellness app, published on the Google Play Store." },
+      { title: "See Application (Kotlin)", desc: "Native Android app improving accessibility by analyzing eye prescriptions and adjusting font size, brightness, and visual settings." },
+    ],
   },
   {
     date: "03/2023 — 12/2023",
     role: "Freelance Mobile App Developer",
     org: "Self-Employed · Karachi",
-    desc: "Delivered end-to-end mobile solutions for clients, including a Café App for food ordering and a Barber Appointment App for scheduling, plus various mini-projects covering UI development, API integration, and backend coordination.",
+    desc: "Delivered end-to-end mobile solutions for clients using React Native and native Android, plus various mini-projects covering UI development, API integration, and backend coordination.",
+    projects: [
+      { title: "Café App", desc: "Food ordering platform for browsing menus and placing pickup/delivery orders." },
+      { title: "Barber Appointment App", desc: "Booking system for scheduling and managing appointments." },
+    ],
   },
   {
     date: "01/2021 — 05/2022",
@@ -75,5 +93,5 @@ export const personalInfo = [
   { label: "Phone", value: "0305 2114394" },
   { label: "Nationality", value: "Pakistani" },
   { label: "Email", value: ["haseebmughalmsb@gmail.com "] },
-  { label: "Languages", value: "Urdu, English" },
+  { label: "Languages", value: "Urdu, English, Punjabi" },
 ];

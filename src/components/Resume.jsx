@@ -13,6 +13,16 @@ function Timeline({ title, items, index }) {
             <div className="ee-role">{item.role}</div>
             <div className="ee-org">{item.org}</div>
             <div className="ee-desc">{item.desc}</div>
+            {item.projects && (
+              <ul className="ee-projects">
+                {item.projects.map((project) => (
+                  <li key={project.title}>
+                    <b>{project.title}</b>
+                    <span className="ee-desc">{project.desc}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
           </div>
         ))}
       </div>

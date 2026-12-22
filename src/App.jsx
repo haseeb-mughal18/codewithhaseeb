@@ -11,11 +11,13 @@ import Blog from "./components/Blog";
 import Footer from "./components/Footer";
 import ProjectsPage from "./components/ProjectsPage";
 import ProjectDetail from "./components/ProjectDetail";
+import BlogPost from "./components/BlogPost";
 import "./App.css";
 
 export default function App() {
   const [view, setView] = useState("home");
   const [selectedProject, setSelectedProject] = useState(null);
+  const [selectedPost, setSelectedPost] = useState(null);
 
   const pendingHash = useRef(null);
 
@@ -53,6 +55,11 @@ export default function App() {
     setView("project-detail");
   };
 
+  const openPost = (id) => {
+    setSelectedPost(id);
+    setView("blog-post");
+  };
+
   const isSubPage = view !== "home";
 
   return (
@@ -76,6 +83,10 @@ export default function App() {
         />
       )}
 
+      {view === "blog-post" && (
+        <BlogPost postId={selectedPost} onBack={() => goHome("#blog")} />
+      )}
+
       {view === "home" && (
         <>
           <Hero onViewProjects={() => setView("projects")} />
@@ -87,7 +98,7 @@ export default function App() {
             onViewAll={() => setView("projects")}
           />
           <Contact />
-          <Blog />
+          <Blog onSelectPost={openPost} />
         </>
       )}
 

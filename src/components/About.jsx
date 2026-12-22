@@ -26,7 +26,7 @@ export default function About() {
               ))}
               <div className="info-item">
                 <b>Website</b>
-                <span>haseebmughal18.github.io/codewithhaseeb</span>
+                <span>haseeb-mughal18.github.io/codewithhaseeb</span>
               </div>
             </div>
 

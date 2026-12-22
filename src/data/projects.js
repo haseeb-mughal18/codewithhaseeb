@@ -2,6 +2,7 @@ import pakThekedaarImg from "../assets/pakthekedaarImg.png";
 import reveloVoxImg from "../assets/ReveloVoxImg.png";
 import seeImg from "../assets/see.png";
 import ygenLogo from "../assets/Ygen_logo.jpeg";
+import eatxImg from "../assets/Eatx_Project.png";
 
 // Show the whole logo instead of cropping it to fill the frame.
 const logoStyle = { objectFit: "contain", background: "#fff" };
@@ -61,8 +62,8 @@ export const projects = [
     description:
       "A React web app that restaurants use for order booking, payments, inventory, and accounts, also packaged with Electron for POS terminals. It runs on .NET APIs and SQL Server. I redesigned the order booking, payment, order recall, and call-center screens, built inventory and finance reports, worked on the inventory dashboard and its APIs, and added QR-based customer feedback on receipts.",
     tags: ["React.js", "Electron", ".NET", "SQL Server"],
-    image: ygenLogo,
-    imageStyle: logoStyle,
+    image: eatxImg,
+    imageStyle: { objectFit: "contain", aspectRatio: "auto" },
     github: "",
     playStoreUrl: "",
   },
